@@ -1,1 +1,0 @@
-[Doraemon tamil](http://tamilstream.net/disney-channel/doraemon-tamil-episode-2/)

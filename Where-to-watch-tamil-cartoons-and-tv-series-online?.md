@@ -1,5 +1,5 @@
 Welcome to the Watch-tamil-cartoons wiki!
-Are you the one who is browsing around the web for watch cartoon tv programs and channels like Chutti Tv, Cartoon network, POGO, Disney XD, Hungama and Nick Tv. These all channel's tv shows are available in [Tamil Cartoon](http://tamilstream.net/tamil-cartoon/) , you can watch it anywhere in the world. 
+Are you the one who is browsing around the web for watch cartoon tv programs and channels like Chutti Tv, Cartoon network, POGO, Disney XD, Hungama and Nick Tv. These all channel's tv shows are available in [Tamil Cartoon](http://tamilstream.net/tamil-cartoon/) it includes full length episodes of almost all cartoon shows, you can watch it anywhere in the world. 
 
 # Here we give you links to quick watch your fav cartoons online
 ***
